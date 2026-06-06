@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schedule</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+  integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<link rel="stylesheet" href="WebsiteStyle.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css">
+<script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+</head>
+  
+<!-- header start -->
+<nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+    <div class="container">
+    <a class="navbar-brand" href="Home.html">Dobu Martial Arts</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item active">
+          <a class="nav-link" href="Home.html">Home <span class="sr-only">(current)</span></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="AboutUs.html">About us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="Classes.html">Classes</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="Special.html">Special Courses</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="Facilities.html">Facilities</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="Instructors.html">Instructors</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="Contact.html">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  </nav>
+  <!-- Header -->
+
+<body>
+    <!---Jiu-jitsu--->
+    <div class="modal fade" id="modalJiuMon" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Monday(Jiu-jitsu)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">19:00-21:00</a>
+                    <a href="Register.html" class="btn btn-primary d-block">15:00-17:00</a>
+                    <a href="Register.html" class="btn btn-primary d-block">19:00-21:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="modal fade" id="modalJiuWed" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Wednesday(Jiu-jitsu)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">19:00-21:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="modal fade" id="modalJiuThu" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Thursday(Jiu-jitsu)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">06:00-07:00</a>
+                    <a href="Register.html" class="btn btn-primary d-block">17:30-19:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="modal fade" id="modalJiuFri" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Friday(Jiu-jitsu)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">08:-10:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="modal fade" id="modalJiuSun" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Sunday(Jiu-jitsu)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">15:00-17:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+        <!---Jiu-jitsu--->
+        <!---Karate--->
+         <div class="modal fade" id="modalKaMon" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Monday(Karate)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">06:00-07:30</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="modal fade" id="modalKaThu" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Thursday(Karate)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">19:00-21:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="modal fade" id="modalKaSat" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Saturday(Karate)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">13:00-14:30</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="modal fade" id="modalKaSun" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Sunday(Karate)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">10:30-12:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+        <!---Karate--->
+        <!---Judo--->
+        <div class="modal fade" id="modalJuTue" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Tuesday(Judo)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">19:00-21:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="modal fade" id="modalJuWed" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Wednesday(Judo)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">17:30-19:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="modal fade" id="modalJuSun" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Sunday(Judo)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">13:00-14:30</a>
+                </div>
+            </div>
+        </div>
+    </div>
+        <!---Judo--->
+        <!---Muay Thai--->
+        <div class="modal fade" id="modalMuMon" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Monday(Muay Thai)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">08:00-10:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="modal fade" id="modalMuTue" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Tuesday(Muay Thai)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">17:30-19:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="modal fade" id="modalMuFri" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Friday(Muay Thai)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">06:00-07:30</a>
+                    <a href="Register.html" class="btn btn-primary d-block">17:30-19:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="modal fade" id="modalMuSat" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Saturday(Muay Thai)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">15:00-17:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+        <!---Muay Thai--->
+        <!---Private Tuition--->
+        <div class="modal fade" id="modalPrMon" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Monday(Private Tuition)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">10:30-12:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="modal fade" id="modalPrTue" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Tuesday(Private Tuition)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">08:00-10:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="modal fade" id="modalPrWed" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Wednesday(Private Tuition)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">08:00-10:00</a>
+                    <a href="Register.html" class="btn btn-primary d-block">10:30-12:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="modal fade" id="modalPrThu" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Thursday(Private Tuition)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">08:00-10:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="modal fade" id="modalPrFri" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Friday(Private Tuition)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">10:30-12:00</a>
+                    <a href="Register.html" class="btn btn-primary d-block">19:00-21:00</a>
+                </div>
+            </div>
+        </div>
+    </div> 
+     <div class="modal fade" id="modalPrSat" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Saturday(Private Tuition)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">08:00-10:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="modal fade" id="modalPrSun" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Sunday(Private Tuition)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">08:00-10:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+        <!---Private Tuition--->
+        <!---Open mat/personal practice--->
+        <div class="modal fade" id="modalOpMon" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Monday(Open mat/personal practice)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">13:00-14:30</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="modal fade" id="modalOpTue" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Tuesday(Open mat/personal practice)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">13:00-14:30</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="modal fade" id="modalOpWed" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Wednesday(Open mat/personal practice)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">13:00-14:30</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="modal fade" id="modalOpThu" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Thursday(Open mat/personal practice)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">13:00-14:30</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="modal fade" id="modalOpFri" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Friday(Open mat/personal practice)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">13:00-14:30</a>
+                </div>
+            </div>
+        </div>
+    </div>
+        <!---Open mat/personal practice--->
+        <!---Kids jiu-jitsu--->
+        <div class="modal fade" id="modalKjiuMon" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Monday(Kids jiu-jitsu)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">15:00-17:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="modal fade" id="modalKjiuThu" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Thursday(Kids jiu-jitsu)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">15:00-17:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+        <!---Kids jiu-jitsu--->
+        <!---Kids judo--->
+        <div class="modal fade" id="modalKjuTue" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Tuesday(Kids judo)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">15:00-17:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+     <div class="modal fade" id="modalKjuFri" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Friday(Kids judo)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">15:00-17:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+        <!---Kids judo--->
+        <!---Kids karate--->
+     <div class="modal fade" id="modalKkaWed" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header text-center">
+                    <h4 style="color: black;" class="modal-title w-100 font-weight-bold key">Wednesday(Kids karate)</h4>
+                    <button type="button" class="btn-close btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <span aria-hidden="true"></span>
+                    </button>
+                </div>
+                <div class="modal-footer d-flex justify-content-center">
+                    <a href="Register.html" class="btn btn-primary d-block">15:00-17:00</a>
+                </div>
+            </div>
+        </div>
+    </div>
+        <!---Kids karate--->
+
+   <div class="container-xxl py-5" id="bake" style="margin-top: 5rem;">
+        <div class="container">
+            <div class="text-center">
+                <h1 style="color: white;" >Martial Arts Class Timetable</h1>
+            </div>
+            <div class="row row-cols-1 row-cols-md-3 g-4" style="color: black;">
+               <div class="col">
+                    <div class="card">
+                        <div class="card-body border-secondary mx-auto mb-3">
+                            <h5 style="text-align: center;">Jiu-jitsu</h5>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalJiuMon">Monday</a>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalJiuWed">Wednesday</a>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalJiuThu">Thursday</a>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalJiuFri">Friday</a>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalJiuSun">Sunday</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <div class="card-body border-secondary mx-auto mb-3">
+                            <h5>Karate</h5>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalKaMon">Monday</a>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalKaThu">Thursday</a>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalKaSat">Saturday</a>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalKaSun">Sunday</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <div class="card-body border-secondary mx-auto mb-3">
+                            <h5>Judo</h5>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalJuTue">Tuesday</a>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalJuWed">Wednesday</a>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalJuSun">Sunday</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <div class="card-body border-secondary mx-auto mb-3">
+                            <h5>Muay Thai</h5>
+                   <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalMuMon">Monday</a>
+                   <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalMuTue">Tuesday</a>
+                   <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalMuFri">Friday</a>
+                   <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalMuSat">Saturday</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <div class="card-body border-secondary mx-auto mb-3">
+                            <h5>Private tuition</h5>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalPrMon">Monday</a>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalPrTue">Tuesday</a>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalPrWed">Wednesday</a>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalPrThu">Thursday</a>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalPrFri">Friday</a>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalPrSat">Saturday</a>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalPrSun">Sunday</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <div class="card-body border-secondary mx-auto mb-3">
+                    <h5>Open mat/personal practice</h5>
+                   <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalOpMon">Monday</a>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalOpTue">Tuesday</a>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalOpWed">Wednesday</a>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalOpThu">Thursday</a>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalOpFri">Friday</a>                      
+                </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <div class="card-body border-secondary mx-auto mb-3">
+                            <h5>Kids jiu-jitsu</h5>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalKjiuMon">Monday</a>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalKjiuThu">Thursday</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <div class="card-body border-secondary mx-auto mb-3">
+                            <h5>Kids judo</h5>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalKjuTue">Tuesday</a>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalKjuFri">Friday</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <div class="card-body border-secondary mx-auto mb-3">
+                            <h5>Kids karate</h5>
+                    <a href="#" class="btn btn-primary d-block" data-bs-toggle="modal" data-bs-target="#modalKkaWed">Wednesday</a>
+                        </div>
+                    </div>
+                </div>
+              </div>
+            </div>
+          </div>
+<!-- Footer start-->
+<div class="container-fluid bg-dark text-light footer pt-5 mt-5 wow fadeIn"
+id="contact">
+  <div class="copyright">
+    <div class="row">
+      <div class="col-md-8 text-center text-md-start mb-3 mb-md-0">
+       <a class="border-bottom" href="#"> &copy;Dobu Martial Arts</a> | All Right Reserved.
+      </div>
+      <div class="d-flex col" >
+        <h3>Follow Us>>></h3>
+        <a class="btn btn-outline-light btn-social"
+          href="https://twitter.com/"><i class="fab fa-twitter"></i>
+        </a> 
+        <a class="btn btn-outline-light btn-social" href="https://www.facebook.com"><i class="fab fa-facebook-f"></i></a>
+        <a class="btn btn-outline-light btn-social" href="https://www.youtube.com/account">
+          <i class="fab fa-youtube"></i></a> 
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Footer end -->
+ <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  </body>
